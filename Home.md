@@ -17,8 +17,10 @@ custom_module  = md-module.py
 
 monitor_port   = COM26
 monitor_speed  = 115200
-build_flags    = -DFLAG
+build_flags    = -DBEEP
 
 ```
+
 [PlatformIO Documentation](https://docs.platformio.org/en/latest/projectconf/sections/env/options/build/build_flags.html)
-[custom_module](https://github.com/Wiz-IO/XC32/tree/main/modules)
+
+[custom_module = ](https://github.com/Wiz-IO/XC32/tree/main/modules)
