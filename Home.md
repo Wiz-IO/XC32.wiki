@@ -4,7 +4,7 @@ The platform will / must support:
 * Baremetal - no Harmony
 * Arduino
 
-# Common Project INI settings ( default values )
+# Common project INI settings ( default values )
 
 ```ini
 custom_xc32    = C:/Program Files/Microchip/xc32/vX.XX ; select other XC32 compiler
