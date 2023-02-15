@@ -23,4 +23,4 @@ build_flags    = -DBEEP
 
 [PlatformIO Documentation](https://docs.platformio.org/en/latest/projectconf/sections/env/options/build/build_flags.html)
 
-[custom_module = ](https://github.com/Wiz-IO/XC32/tree/main/modules)
+[custom_module = md-module.py](https://github.com/Wiz-IO/XC32/tree/main/modules)
