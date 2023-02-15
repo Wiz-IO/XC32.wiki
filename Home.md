@@ -4,6 +4,15 @@ The platform will / must support:
 * Baremetal - no Harmony
 * Arduino
 
+# Integrated Uploader 
+**PicKit4 / Snap**
+
+Uploader use "libusb-1.0.dll" https://github.com/libusb/libusb/releases
+
+Put DLL in PlatformIO Python folder ( .platformio/penv/Scripts )
+
+or use Microchip IPE
+
 # Common project INI settings ( default values )
 
 ```ini
