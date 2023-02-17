@@ -9,7 +9,7 @@ The Platform use **installed Microchip XC32 compiler** ( must work on Windows / 
 [Install XC32 from the Microchip website](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers/downloads-documentation#XC32). Default used is v4.21<br> 
 If you want to use other version - Project INI
 ```ini
-custom_xc32 = PATH/Microchip/xc32/vX.XX ; change compiller path
+custom_xc32 = PATH-TO/Microchip/xc32/vX.XX ; change compiller path
 ```
 **OR** if you don't want to constantly edit in the path<br>
 Open folder **USER_PATH\.platformio\platforms\XC32** <br>
