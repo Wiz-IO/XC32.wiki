@@ -23,7 +23,7 @@ C:\\Program Files\\Microchip\\xc32\\vX.XX
 # Uploader 
 Integrated for **PicKit4 / Snap** and/or PKOB(3) for Curiosity board<br>
 Uploader use "**libusb-1.0**" https://github.com/libusb/libusb/releases<br>
-Download and Put DLL/LIB in PlatformIO Python folder ( USER \ .platformio/penv/Scripts )<br>
+Download and Put DLL/LIB in PlatformIO Python folder ( USER / .platformio/penv/Scripts )<br>
 **OR** use Microchip IPE<br>
 
 # Common project INI settings ( default values )
