@@ -53,13 +53,7 @@ build_flags    = -DSOME_DEFINES ; look PlatformIO documentation
 ## [CoreMark Performance Benchmark](https://github.com/PaulStoffregen/CoreMark)
 ```
 CoreMark Performance Benchmark
-
-CoreMark measures how quickly your processor can manage linked
-lists, compute matrix multiply, and execute state machine code.
-
-Iterations/Sec is the main benchmark result, higher numbers are better
-Running.... (usually requires 12 to 20 seconds)
-
+......
 2K performance run parameters for coremark.
 CoreMark Size    : 666
 Total ticks      : 13000
