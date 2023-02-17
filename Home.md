@@ -6,7 +6,7 @@ The platform will / must support:
 
 # Compiler
 The Platform use **installed Microchip XC32 compiler** ( must work on Windows / Linux / Mac )<br>
-nstall XC32 from the Microchip website. Default is v4.21<br> 
+Install XC32 from the Microchip website. Default used is v4.21<br> 
 If you want to use other version:
 ```ini
 custom_xc32 = PATH/Microchip/xc32/vX.XX ; change compiller path
