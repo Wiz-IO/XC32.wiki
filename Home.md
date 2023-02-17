@@ -5,7 +5,7 @@ The platform will / must support:
 * Arduino
 
 # Compiler
-The Platform use **preinstalled Microchip XC32 compiler** ( must work on Windows / Linux / Mac )<br>
+The Platform use **installed Microchip XC32 compiler** ( must work on Windows / Linux / Mac )<br>
 [Install XC32 from the Microchip website](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers/downloads-documentation#XC32). Default used is v4.21<br> 
 If you want to use other version - Project INI
 ```ini
