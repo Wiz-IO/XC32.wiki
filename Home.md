@@ -35,8 +35,8 @@ or use Microchip IPE
 custom_xc32    = C:/Program Files/Microchip/xc32/v4.21 ; select other XC32 compiler
 custom_heap    = 65536
 custom_stack   = 1024
-custom_opt     = -O1    ; 0 or 1 for free compiler
-custom_mapfile = 0      ; create mapfil
+custom_opt     = -O1    ; -O0 or -O1 for free compiler
+custom_mapfile = 0      ; create map-file
 
 custom_module  = md-module.py
 
