@@ -15,8 +15,9 @@ custom_xc32 = PATH-TO/Microchip/xc32/vX.XX ; change compiller path
 _( default used is: C:\\Program Files\\Microchip\\xc32\\v4.21 )_<br><br>
 Open folder **USER \ .platformio\platforms\XC32** <br>
 Create text file **XC32PATH** Open, Edit and Put path to your compiler<br>
+Example:
 ```txt
-C:\\Program Files\\Microchip\\xc32\\vX.XX <---- any version
+C:\\Program Files\\Microchip\\xc32\\vX.XX
 ```
 
 # Integrated Uploader 
