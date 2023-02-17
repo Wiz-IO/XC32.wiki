@@ -32,17 +32,17 @@ or use Microchip IPE
 # Common project INI settings ( default values )
 
 ```ini
-custom_xc32    = C:/Program Files/Microchip/xc32/vX.XX ; select other XC32 compiler
+custom_xc32    = C:/Program Files/Microchip/xc32/v4.21 ; select other XC32 compiler
 custom_heap    = 65536
 custom_stack   = 1024
-custom_opt     = -O1
-custom_mapfile = 0
+custom_opt     = -O1    ; 0 or 1 for free compiler
+custom_mapfile = 0      ; create mapfil
 
 custom_module  = md-module.py
 
 monitor_port   = COM26
 monitor_speed  = 115200
-build_flags    = -DBEEP
+build_flags    = -DSOME_DEFINES ; look PlatformIO documentation
 
 ```
 
