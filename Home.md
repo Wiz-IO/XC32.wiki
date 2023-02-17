@@ -76,5 +76,13 @@ seedcrc          : 0xE9F5
 [0]crcfinal      : 0xA14C
 Correct operation validated. See README.md for run and reporting rules.
 CoreMark 1.0 : 461.54 / GCC4.8.3 MPLAB XC32 Compiler v2.10 ( -O1 ) / STACK
-CoreMark 1.0 : 125.16 / GCC4.8.3 MPLAB XC32 Compiler v2.10 ( -O0 ) / STACK
+
+
+XC32-v4.21 (x64) GCC8.3.1
+O0      = 120.66
+O1      = 470.26
+O2      = 595.33
+O3      = 577.40
+Os      = 468.24
+Ofast   = 577.40
 ```
