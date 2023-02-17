@@ -52,8 +52,6 @@ build_flags    = -DSOME_DEFINES ; look PlatformIO documentation
 
 ## [CoreMark Performance Benchmark](https://github.com/PaulStoffregen/CoreMark)
 ```
-CoreMark Performance Benchmark
-......
 2K performance run parameters for coremark.
 CoreMark Size    : 666
 Total ticks      : 13000
