@@ -12,8 +12,8 @@ If you want to use other version - Project INI
 custom_xc32 = PATH/Microchip/xc32/vX.XX ; change compiller path
 ```
 **OR** if you don't want to constantly edit in the path<br>
-open folder USER_PATH\.platformio\platforms\XC32 <br>
-create text file **XC32PATH**, open, edit and put path to your compiler<br>
+Open folder **USER_PATH\.platformio\platforms\XC32** <br>
+Create text file **XC32PATH**, Open, Edit and Put path to your compiler<br>
 ```txt
 C:\\Program Files\\Microchip\\xc32\\vX.XX <---- any version
 ```
