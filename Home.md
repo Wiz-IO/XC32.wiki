@@ -20,8 +20,8 @@ Example:
 C:\\Program Files\\Microchip\\xc32\\vX.XX
 ```
 
-# Integrated Uploader 
-**PicKit4 / Snap**
+# Uploader 
+Integrated for **PicKit4 / Snap** and/or PKOB(3) for Curiosity board
 
 Uploader use "libusb-1.0.dll" https://github.com/libusb/libusb/releases
 
