@@ -39,7 +39,7 @@ custom_module  = md-module.py ; read below
 
 monitor_port   = COM26
 monitor_speed  = 115200
-build_flags    = -DSOME_DEFINES ; look PlatformIO documentation
+build_flags    = -DSOME_DEFINES ; read PlatformIO documentation
 
 ```
 
