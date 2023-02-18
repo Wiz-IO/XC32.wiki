@@ -35,7 +35,7 @@ custom_stack   = 1024
 custom_opt     = -O1    ; -O0 or -O1 for free compiler
 custom_mapfile = False  ; create map-file
 
-custom_module  = md-module.py
+custom_module  = md-module.py ; read below
 
 monitor_port   = COM26
 monitor_speed  = 115200
