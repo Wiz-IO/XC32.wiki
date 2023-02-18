@@ -33,7 +33,7 @@ custom_xc32    = C:/Program Files/Microchip/xc32/v4.21 ; select other XC32 compi
 custom_heap    = 65536
 custom_stack   = 1024
 custom_opt     = -O1    ; -O0 or -O1 for free compiler
-custom_mapfile = 0      ; create map-file
+custom_mapfile = False  ; create map-file
 
 custom_module  = md-module.py
 
