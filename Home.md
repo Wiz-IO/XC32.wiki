@@ -37,9 +37,9 @@ custom_mapfile = False  ; create map-file
 
 custom_module  = md-module.py ; read below
 
+build_flags    = -DSOME_DEFINES ; read PlatformIO documentation
 monitor_port   = COM26
 monitor_speed  = 115200
-build_flags    = -DSOME_DEFINES ; read PlatformIO documentation
 
 ```
 
