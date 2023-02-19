@@ -5,7 +5,7 @@ The platform will / must support:
 * Arduino
 
 # Boards
-* Curiosity v1.0
+* Curiosity v1.0 [PIC32MZ2048EFM100](https://www.microchip.com/en-us/product/PIC32MZ2048EFM100)
 * **Looking for Hardware cooperation**
 
 # Compiler
