@@ -4,6 +4,10 @@ The platform will / must support:
 * Baremetal - no Harmony
 * Arduino
 
+# Boards
+* Curiosity v1.0
+* **Looking for Hardware cooperation**
+
 # Compiler
 The Platform use **installed Microchip XC32 compiler** ( must work on Windows / Linux / Mac )<br>
 [Install XC32 from the Microchip website](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers/downloads-documentation#XC32). Default used is v4.21<br> 
