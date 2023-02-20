@@ -36,10 +36,11 @@ Download and Put DLL/LIB in PlatformIO Python folder ( USER / .platformio/penv/S
 custom_xc32    = C:/Program Files/Microchip/xc32/v4.21 ; select other XC32 compiler
 custom_heap    = 65536
 custom_stack   = 1024
-custom_opt     = -O1    ; -O0 or -O1 for free compiler
-custom_mapfile = False  ; create map-file
-
-custom_module  = md-module.py ; read below
+custom_opt     = -O1                  ; -O0 or -O1 for free compiler
+custom_linker  = p32MZ2048EFM100.ld   ; userware.ld
+custom_name    = APPLICATION          ; change application name
+custom_mapfile = False                ; create map-file
+custom_module  = md-module.py         ; read below
 
 build_flags    = -DSOME_DEFINES ; read PlatformIO documentation
 monitor_port   = COM26
