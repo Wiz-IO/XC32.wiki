@@ -29,7 +29,12 @@ Integrated for **PicKit4 / Snap** and/or PKOB(3) for Curiosity board<br>
 Uploader use "**libusb-1.0**" https://github.com/libusb/libusb/releases<br>
 Download and Put DLL/LIB in PlatformIO Python folder ( USER / .platformio/penv/Scripts )<br>
 **OR** use Microchip IPE<br>
-TODO: Microsoft UF2 ( USB MSD )
+**OR** [Microsoft UF2 ( USB MSD )](https://github.com/microsoft/uf2)
+```ini
+upload_protocol = UF2
+custom_linker   = application.ld
+```
+_(configuration bits are set by the bootloader)_
 
 # Common project INI settings ( default values )
 
