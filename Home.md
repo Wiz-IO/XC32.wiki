@@ -34,7 +34,7 @@ Download and Put DLL/LIB in PlatformIO Python folder ( USER / .platformio/penv/S
 upload_protocol = UF2
 custom_linker   = application.ld
 ```
-_(configuration bits are set by the bootloader)_
+_( note: the configuration bits are set by the bootloader )_
 
 # Common project INI settings ( default values )
 
