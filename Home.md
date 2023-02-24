@@ -81,7 +81,9 @@ CoreMark 1.0 : 461.54 / GCC4.8.3 MPLAB XC32 Compiler v2.10 ( -O1 ) / STACK
 
 XC32-v4.21 (x64) GCC8.3.1
 O0      = 120.66 ( free )
-O1      = 470.26 ( free )          nice
+..      = 153.76 ( Raspberry PI Pico )
+..      = 351.33 ( ESP32 )
+O1      = 470.26 ( free )     <--- nice
 O2      = 595.33 ( licensed ) <--- wow !!!
 O3      = 577.40 ( licensed )
 Os      = 468.24 ( licensed )
