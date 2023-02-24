@@ -7,7 +7,7 @@ The platform will / must support:
 # Boards
 * Curiosity v1.0 [PIC32MZ2048EFM100](https://www.microchip.com/en-us/product/PIC32MZ2048EFM100)
 * * Curiosity PIC32MZ ( PKOB )
-* * WizIO-PIC32MZ-EFM100 is as Curiosity ( PIC32MZ2048EFM100 ) but uploader is PK4 or UF2
+* * WizIO-PIC32MZ-EFM100 is as Curiosity ( PIC32MZ2048EFM100 ) but uploader is PK4/SNAP or UF2
 * **Looking for Hardware cooperation**
 
 # Compiler
