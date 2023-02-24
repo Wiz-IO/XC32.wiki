@@ -79,7 +79,7 @@ seedcrc          : 0xE9F5
 Correct operation validated. See README.md for run and reporting rules.
 CoreMark 1.0 : 461.54 / GCC4.8.3 MPLAB XC32 Compiler v2.10 ( -O1 ) / STACK
 
-XC32-v4.21 (x64) GCC8.3.1
+XC32-v4.21 (x64) GCC8.3.1 ( compiler last version)
 O0      = 120.66 ( free compiler )
 ..      = 153.76 ( Raspberry PI Pico )
 ..      = 351.33 ( ESP32 )
