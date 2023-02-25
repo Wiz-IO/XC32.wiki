@@ -10,7 +10,7 @@ when using libraries from the web, Check and Edit<br>
 # Additions
 
 ## Soft Timers
-[Miliseconds software timers](https://github.com/Wiz-IO/framework-XC32/tree/main/src/SYS_Timers), executed with loop()
+[Miliseconds software timers](https://github.com/Wiz-IO/framework-XC32/tree/main/src/SYS_Timers), executed with [loop()](https://github.com/Wiz-IO/framework-XC32/blob/main/arduino/cores/EFM/arduino.cpp#L29)
 ```c
 
 void timer_cb(struct swTimer_t *timer){
