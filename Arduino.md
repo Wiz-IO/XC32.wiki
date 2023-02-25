@@ -11,10 +11,20 @@ when using libraries from the web, Check and Edit<br>
 
 ## Soft Timers
 Miliseconds software timers, executed with loop()
+```c
+
+void timer_cb(struct swTimer_t *timer){
+    digitalToggle( LED );
+}
+
+swTimer_t  T = swTimer(1000 ms, ONESHOT / PERIODIC, timer_cb);
+
+```
 
 ## FreeRTOS mode
 ```ini
 custom_module = $MODULES/common/md-freertos.py
 ```
 setup() & loop() is executed in OS main task<br>
-Default ARDUINO_STACK_SIZE =  ( 10 * 1024 ) or predefine it
+Default ARDUINO_STACK_SIZE =  ( 10 * 1024 ) or predefine it<br>
+Do not forget yield()
