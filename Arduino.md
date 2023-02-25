@@ -18,6 +18,7 @@ void timer_cb(struct swTimer_t *timer){
 }
 
 swTimer_t  T = swTimer(1000 ms, ONESHOT or PERIODIC, timer_cb);
+swTimerStart( T ); // swTimerStop( T )
 
 ```
 
