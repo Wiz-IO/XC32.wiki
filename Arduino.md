@@ -17,7 +17,7 @@ void timer_cb(struct swTimer_t *timer){
     digitalToggle( LED );
 }
 
-swTimer_t  T = swTimer(1000 ms, ONESHOT / PERIODIC, timer_cb);
+swTimer_t  T = swTimer(1000 ms, ONESHOT or PERIODIC, timer_cb);
 
 ```
 
