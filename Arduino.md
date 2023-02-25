@@ -7,8 +7,14 @@ It should work like a normal Arduino. There are two differences
 when using libraries from the web, Check and Edit<br>
 **library.properties** ... architectures=**Arduino** _( capitalized )_
 
-## Additions
+# Additions
 
-# Soft Timers
+## Soft Timers
+Miliseconds software timers, executed with loop()
 
-# FreeRTOS mode
+## FreeRTOS mode
+```ini
+custom_module = $MODULES/common/md-freertos.py
+```
+setup() & loop() is executed in OS main task<br>
+Default ARDUINO_STACK_SIZE =  ( 10 * 1024 ) or predefine it
