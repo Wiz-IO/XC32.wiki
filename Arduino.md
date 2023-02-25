@@ -27,5 +27,4 @@ swTimerStart( T );
 custom_module = $MODULES/common/md-freertos.py
 ```
 setup() & loop() is executed in OS main task<br>
-Default ARDUINO_STACK_SIZE =  ( 10 * 1024 ) or predefine it<br>
-Do not forget yield()
+Default ARDUINO_STACK_SIZE = ( 10 * 1024 ) or pre-define it<br>
