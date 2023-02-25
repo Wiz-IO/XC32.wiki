@@ -26,5 +26,5 @@ swTimerStart( T );
 ```ini
 custom_module = $MODULES/common/md-freertos.py
 ```
-setup() & loop() is executed in OS main task<br>
+setup() & loop() is executed in OS [main task](https://github.com/Wiz-IO/framework-XC32/blob/main/arduino/cores/EFM/arduino.cpp#L50)<br>
 Default ARDUINO_STACK_SIZE = ( 10 * 1024 ) or pre-define it<br>
